@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — AidLink</title>
+<meta name="description" content="Politique de confidentialité de l'application iOS AidLink — RGPD, données collectées, finalités, droits et modalités d'exercice.">
+<meta name="robots" content="index,follow">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+<header class="site">
+  <a href="./" class="brand"><span class="aid">Aid</span><strong>Link</strong></a>
+  <nav class="crumbs"><a href="./">Accueil</a> · Politique de confidentialité</nav>
+</header>
+
+<main>
+
+<h1>Politique de confidentialité</h1>
+<p class="meta">Version 1.0 — En vigueur depuis le 11 mai 2026.</p>
+
+<blockquote class="warn">
+  <p><strong>Statut juridique.</strong> Ce texte a été rédigé sans intervention d'avocat. Il est acceptable pour la phase TestFlight bêta. Une relecture juridique professionnelle est fortement recommandée avant publication sur l'App Store public.</p>
+</blockquote>
+
+<h2>1. Responsable du traitement</h2>
+<p>Le responsable du traitement au sens du Règlement (UE) 2016/679 (« RGPD ») est :</p>
+<ul>
+  <li><strong>Identité</strong> : Cédrik Saraiva</li>
+  <li><strong>Statut</strong> : éditeur individuel de l'application AidLink</li>
+  <li><strong>Adresse postale</strong> : <em>à compléter avant publication</em></li>
+  <li><strong>Email de contact</strong> : <a href="mailto:cedriksaraiva@icloud.com">cedriksaraiva@icloud.com</a></li>
+</ul>
+<p>Aucun délégué à la protection des données (DPO) n'est désigné, la taille du traitement et son périmètre ne le rendant pas obligatoire au sens des articles 37 à 39 RGPD.</p>
+
+<h2>2. Application concernée</h2>
+<p>AidLink est une application iOS native distribuée par l'App Store Apple, destinée à la coordination collaborative entre aidants (familiaux et professionnels) autour d'une personne en perte d'autonomie.</p>
+
+<h2>3. Données collectées</h2>
+
+<h3>3.1 Données d'identification</h3>
+<table>
+  <thead><tr><th>Donnée</th><th>Source</th><th>Caractère</th></tr></thead>
+  <tbody>
+    <tr><td>Nom affiché (<code>displayName</code>)</td><td>Saisie utilisateur</td><td>Obligatoire à la création d'espace</td></tr>
+    <tr><td>Email</td><td>Saisie utilisateur</td><td>Optionnel</td></tr>
+    <tr><td>Numéro de téléphone</td><td>Saisie utilisateur</td><td>Optionnel</td></tr>
+    <tr><td>Photo de profil</td><td>Saisie utilisateur (PhotosPicker)</td><td>Optionnel</td></tr>
+    <tr><td>Identifiant iCloud (record name)</td><td>Apple iCloud</td><td>Obligatoire pour la synchronisation CloudKit</td></tr>
+  </tbody>
+</table>
+
+<h3>3.2 Données de santé (catégorie sensible — Art. 9 RGPD)</h3>
+<table>
+  <thead><tr><th>Donnée</th><th>Caractère</th></tr></thead>
+  <tbody>
+    <tr><td>Observations journalières (texte libre)</td><td>Optionnel</td></tr>
+    <tr><td>Notations 1 à 5 par catégorie (humeur, alimentation, médication, mobilité, autre)</td><td>Optionnel</td></tr>
+    <tr><td>Signaux vitaux taggés (chute, fièvre, refus alimentaire, perte de poids)</td><td>Optionnel</td></tr>
+    <tr><td>Alertes déclenchées (manuelles ou automatiques)</td><td>Optionnel</td></tr>
+    <tr><td>Informations médicales du bénéficiaire (traitements, allergies, médecin référent, groupe sanguin)</td><td>Optionnel</td></tr>
+  </tbody>
+</table>
+
+<h3>3.3 Données techniques</h3>
+<ul>
+  <li>Logs locaux iOS (rapports de plantage natifs Apple, si activés dans Réglages iOS).</li>
+  <li>État de connexion iCloud (statut du compte, autorisations notifications, autorisation photo).</li>
+</ul>
+
+<h3>3.4 Données NON collectées</h3>
+<p>L'application ne collecte aucune des données suivantes :</p>
+<ul>
+  <li>Géolocalisation (Phase 2 — usage géofence uniquement local)</li>
+  <li>Données biométriques Face ID / Touch ID (gérées localement par iOS via <code>LocalAuthentication</code>, jamais lues par AidLink)</li>
+  <li>Identifiants publicitaires (IDFA)</li>
+  <li>Traceurs analytiques tiers (Google Analytics, Firebase, etc.)</li>
+  <li>Réseaux sociaux</li>
+</ul>
+
+<h2>4. Finalités du traitement</h2>
+<ol>
+  <li><strong>Fournir le service de coordination</strong> : permettre l'écriture du journal, la consultation par les membres de l'espace, l'envoi d'alertes.</li>
+  <li><strong>Sécuriser l'accès</strong> : authentification Face ID / Touch ID.</li>
+  <li><strong>Notifier en temps utile</strong> : push iOS pour alertes, rappels doux à 48 h.</li>
+  <li><strong>Permettre la portabilité</strong> : export PDF du journal et profil (droit RGPD Art. 20).</li>
+</ol>
+
+<h2>5. Base juridique du traitement</h2>
+<table>
+  <thead><tr><th>Finalité</th><th>Base juridique RGPD</th></tr></thead>
+  <tbody>
+    <tr><td>Service de coordination (création espace, journal, profil)</td><td><strong>Art. 6 §1.a</strong> — consentement explicite à la création du compte</td></tr>
+    <tr><td>Traitement de données de santé</td><td><strong>Art. 9 §2.a</strong> — consentement explicite, libre et éclairé, recueilli au moyen d'un toggle distinct lors de l'onboarding</td></tr>
+    <tr><td>Notifications</td><td><strong>Art. 6 §1.a</strong> — autorisation iOS, révocable à tout moment dans les Réglages</td></tr>
+    <tr><td>Authentification biométrique</td><td><strong>Art. 6 §1.b</strong> — exécution du contrat de service</td></tr>
+  </tbody>
+</table>
+<p>Le consentement aux données de santé est requis dès le premier lancement de l'application et horodaté dans <code>UserDefaults</code> (<code>aidlink.consent.healthDataAt</code>) à des fins de traçabilité (article 7 §1 RGPD — démonstration du recueil).</p>
+
+<h2>6. Destinataires des données</h2>
+<p>Vos données restent dans <strong>votre container iCloud privé</strong> Apple. Elles ne sont <strong>jamais</strong> transmises à un serveur tiers exploité par l'éditeur ni à aucun partenaire commercial.</p>
+<p>Sont susceptibles d'y accéder, dans la limite des permissions accordées :</p>
+<ul>
+  <li><strong>Vous-même</strong>, depuis tous vos appareils Apple connectés au même compte iCloud.</li>
+  <li><strong>Les autres membres de l'espace partagé</strong> (<code>CKShare</code>), invités par lien iCloud et validés explicitement par l'administrateur — selon leur rôle (<em>familyCaregiver</em> / <em>professional</em> / <em>beneficiary</em>).</li>
+  <li><strong>Apple Inc.</strong>, en qualité de sous-traitant technique, pour le seul hébergement et la synchronisation iCloud.</li>
+</ul>
+<p>Aucune donnée n'est vendue, louée ou cédée à un tiers à des fins de prospection commerciale.</p>
+
+<h2>7. Transferts hors Union européenne</h2>
+<p>Apple iCloud peut héberger vos données dans des datacenters situés hors de l'Union européenne, principalement aux États-Unis, en fonction de votre région et de l'optimisation de la latence.</p>
+<p>Apple Inc. est certifiée au titre du cadre <strong>EU-US Data Privacy Framework</strong> (décision d'adéquation de la Commission européenne du 10 juillet 2023) et applique les <strong>Clauses Contractuelles Types</strong> de la Commission européenne pour les transferts ne relevant pas du cadre d'adéquation. Détails et liste à jour : <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</p>
+
+<h2>8. Durée de conservation</h2>
+<table>
+  <thead><tr><th>Type de donnée</th><th>Durée</th></tr></thead>
+  <tbody>
+    <tr><td>Données du compte (profil membre)</td><td>Tant que le compte iCloud lié reste actif et que l'application n'est pas désinstallée</td></tr>
+    <tr><td>Données d'un espace bénéficiaire actif</td><td>Tant que l'espace n'est pas supprimé manuellement par l'administrateur</td></tr>
+    <tr><td>Données après suppression d'espace</td><td>Effacement immédiat (cascade SwiftData + révocation <code>CKShare</code>)</td></tr>
+    <tr><td>Données après décès du bénéficiaire</td><td>Phase 2 — archive en lecture seule limitée à 6 mois, puis suppression automatique</td></tr>
+    <tr><td>Données de consentement RGPD</td><td>Conservées tant que le compte existe, à des fins probatoires (Art. 7 §1)</td></tr>
+  </tbody>
+</table>
+
+<h2>9. Sécurité des données</h2>
+<ul>
+  <li><strong>Communications iCloud</strong> chiffrées de bout en bout par Apple (TLS + chiffrement at-rest).</li>
+  <li><strong>Authentification locale</strong> par Face ID / Touch ID (<code>LocalAuthentication</code>).</li>
+  <li><strong>Authentification iCloud</strong> déléguée à Apple (mot de passe Apple ID + 2FA recommandée).</li>
+  <li><strong>Pas de mots de passe stockés</strong> par l'application.</li>
+  <li><strong>Pas de cookies, pas de trackers</strong>, pas de SDK tiers.</li>
+</ul>
+<p>Vous restez responsable de la confidentialité de votre appareil, de votre compte iCloud et des liens d'invitation <code>CKShare</code> que vous partagez.</p>
+
+<h2>10. Vos droits (Art. 15 à 22 RGPD)</h2>
+<p>Vous disposez, à tout moment, des droits suivants sur vos données :</p>
+<table>
+  <thead><tr><th>Droit</th><th>Modalité d'exercice</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Accès</strong> (Art. 15)</td><td>Export PDF complet depuis <em>Réglages → Données personnelles → Exporter mes données</em></td></tr>
+    <tr><td><strong>Rectification</strong> (Art. 16)</td><td>Édition libre depuis l'onglet Profil (bénéficiaire) ou <em>Réglages → Mon profil</em> (membre)</td></tr>
+    <tr><td><strong>Effacement</strong> (Art. 17)</td><td>Suppression in-app immédiate depuis <em>Réglages → Supprimer cet espace</em></td></tr>
+    <tr><td><strong>Limitation</strong> (Art. 18)</td><td>Nous écrire — désactivation logique de l'espace possible (Phase 2)</td></tr>
+    <tr><td><strong>Portabilité</strong> (Art. 20)</td><td>Export PDF (formats structurés JSON/CSV envisagés en Phase 2)</td></tr>
+    <tr><td><strong>Opposition</strong> (Art. 21)</td><td>Nous écrire à l'adresse de contact</td></tr>
+    <tr><td><strong>Retrait du consentement</strong> (Art. 7 §3)</td><td>Suppression de l'espace = retrait global ; pour un retrait granulaire (notifications, données de santé), nous contacter</td></tr>
+  </tbody>
+</table>
+<p><strong>Délai de réponse</strong> : 1 mois maximum à compter de la réception de la demande (Art. 12 §3 RGPD), prorogeable de 2 mois en cas de complexité particulière, avec information motivée à l'utilisateur.</p>
+
+<h2>11. Droit de réclamation auprès de la CNIL</h2>
+<p>Si vous estimez que le traitement de vos données ne respecte pas la réglementation, vous pouvez introduire une réclamation auprès de la <strong>Commission Nationale de l'Informatique et des Libertés</strong> :</p>
+<ul>
+  <li>3 place de Fontenoy, TSA 80715, 75334 Paris Cedex 07</li>
+  <li>Téléphone : 01 53 73 22 22</li>
+  <li><a href="https://www.cnil.fr/">cnil.fr</a></li>
+</ul>
+
+<h2>12. Cookies et traceurs</h2>
+<p>AidLink étant une application iOS native, <strong>aucun cookie n'est utilisé</strong>. Aucun traceur publicitaire (IDFA) n'est lu.</p>
+
+<h2>13. Mineurs</h2>
+<p>L'application n'est <strong>pas destinée aux personnes mineures</strong>. La création d'un compte requiert un compte Apple iCloud, lequel est soumis aux conditions Apple (16 ans en France hors autorisation parentale).</p>
+<p>Le bénéficiaire d'un espace peut être mineur (enfant à charge), mais la création de l'espace est réalisée par un aidant majeur agissant en qualité de représentant légal.</p>
+
+<h2>14. Modification de la politique</h2>
+<p>La présente politique peut être mise à jour pour refléter des évolutions techniques, fonctionnelles ou réglementaires. Toute <strong>modification substantielle</strong> :</p>
+<ol>
+  <li>Sera annoncée dans l'application au prochain lancement.</li>
+  <li>Pourra nécessiter une nouvelle acceptation explicite (notamment pour les modifications affectant les données de santé).</li>
+  <li>Mettra à jour le numéro de version en tête de ce document et la valeur de <code>Constants.currentTermsVersion</code>.</li>
+</ol>
+
+<h2>15. Contact</h2>
+<p>Pour toute question relative à la présente politique ou à l'exercice de vos droits :</p>
+<ul>
+  <li>Email : <a href="mailto:cedriksaraiva@icloud.com">cedriksaraiva@icloud.com</a></li>
+  <li>Sujet recommandé : <code>[AidLink — RGPD] &lt;objet&gt;</code></li>
+</ul>
+
+<hr>
+
+<p class="meta"><strong>Référence légale</strong> : Règlement (UE) 2016/679 du 27 avril 2016 (RGPD) · Loi n° 78-17 du 6 janvier 1978 modifiée (« Informatique et Libertés ») · Code de la santé publique Art. L. 1110-4 · App Store Review Guideline 5.1.1.</p>
+
+</main>
+
+<footer class="site">
+  <p><a href="./">← Retour à l'accueil</a> · <a href="mentions-legales.html">Mentions légales</a> · © 2026 AidLink</p>
+</footer>
+
+</div>
+</body>
+</html>
